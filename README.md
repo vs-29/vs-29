@@ -24,5 +24,5 @@
 
 ### 📫 Reach me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishnavi-pawar-944402227/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:vaishnavipawarofficial2026@gmail.com)
+- **Email:** [vaishnavipawarofficial2026@gmail.com](mailto:vaishnavipawarofficial2026@gmail.com)
+- **LinkedIn:** [linkedin.com/in/vaishnavi-pawar-944402227](https://www.linkedin.com/in/vaishnavi-pawar-944402227/)
