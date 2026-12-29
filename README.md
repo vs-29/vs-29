@@ -20,7 +20,6 @@
 
 - Global Rank 100, ICPC AlgoQueen 2024
 - Rank 2109 of 50,000, Meta Hacker Cup
-- 370+ problems solved on [LeetCode](https://leetcode.com/u/vsp-29/)
 
 ### 📫 Reach me
 
